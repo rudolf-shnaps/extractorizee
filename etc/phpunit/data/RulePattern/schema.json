@@ -1,0 +1,30 @@
+{
+	"patterns":
+		{
+			"int": "^[0-9]{1,}$",
+			"str": "^[a-z]{1,}$",
+			"id": "^id[0-9]{1,}$",
+			"err" : "$[^"
+		},
+	"template":
+		{
+			"scalar1": ["type: int", "pattern: int"],
+			"scalar2": ["type: str", "pattern: str"],
+			"scalar_err": ["type: int", "pattern: str"],
+			"scalar_union": ["type: int", "pattern: str|int|id"],
+
+			"list_of_int": ["type: list<int>", "pattern:#<int>"],
+			"list_key": ["type: list<int>", "pattern:#<str, int>"],
+			"list_of_err": ["type: list<int>", "pattern:#<str>"],
+			"list_of_union": ["type: list<str>", "pattern:#<int|id>"],
+
+			"obj_of_int": ["type: obj<int>", "pattern:#<int>"],
+			"obj_key": ["type: obj<str, int>", "pattern:#<id, int>"],
+			"obj_key_err": ["type: obj<str, int>", "pattern:#<int, int>"],
+			"obj_of_err": ["type: obj<int>", "pattern:#<str>"],
+			"obj_of_union": ["type: obj<str, int>", "pattern:#<int|id, str|int|id>"],
+
+			"type_exclude": ["type:obj", "pattern:int"],
+			"pattern_err": ["type:str", "pattern:err"]
+		}
+}

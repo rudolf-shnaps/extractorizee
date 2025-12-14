@@ -1,0 +1,50 @@
+{
+    "template":
+    {
+        "message": ["type: int", "length: #..10"],
+        "comment": ["type: string", "default: empty_str"],
+        "phoneVariation": ["type: str", "pattern: wrong_phone"],
+        "name": {
+            "first": ["type: str", "non-empty: str"],
+            "middle": ["type: str", "required: false"],
+            "last": ["type: str", "non-empty: str"]
+        },
+        "locations": ["type: list<location>", "non-empty: #<obj>"],
+        "creditCards": ["type: obj<num, card>", "pattern: #<card_number, #>"]
+    },
+
+    "structs":
+    {
+        "location": {
+            "street": ["type: str", "required: false"],
+            "city": ["type: str", "required: false"],
+            "state": ["type: str", "required: false"],
+            "country": ["type: str", "required: false", "default: country"],
+            "zip": ["type: str", "required: false", "pattern: zip"],
+            "coordinates": {
+                "latitude": ["type: null|num"],
+                "longitude": ["type: null|num"]
+            }
+        },
+        "card": {
+            "cvv": ["type: int"],
+            "issuer": ["type: str|null"]
+        },
+        "card_hidden": {
+            "hidden": ["type: bool"]
+        }
+    },
+
+    "patterns":
+    {
+        "wrong_phone": "^\\+[0-9]{3}\\s\\([0-9]{3}\\)\\s[0-9]{3}-[0-9]{2}-[0-9]{2}$",
+        "zip": "^[0-9]{5}-[0-9]{4}$",
+        "card_number": "^[0-9]{16}$"
+    },
+
+    "defaults":
+    {
+        "empty_str": "",
+        "country": "Unknown"
+    }
+}

@@ -1,0 +1,43 @@
+{
+	"structs":
+		{
+			"struct_not_required": ["required:false", "type: list", "default:int"],
+			"struct_required": ["required:true", "type: list", "default:str"],
+			"exists":
+				{
+					"a": ["type:int"],
+					"b": ["required:false", "default:int"]
+				}
+		},
+	"defaults":
+		{
+			"int_null": 0,
+			"str_null": "",
+			"int": 123,
+			"str": "asd",
+			"list": [1,2,3],
+			"obj":
+				{
+					"a": 1,
+					"b": 2,
+					"3": 3
+				}
+		},
+	"template":
+		{
+			"int_null": ["required:true", "type:list", "default:int_null", "non-empty:int"],
+			"str_null": ["required:true", "type:list", "default:str_null", "non-empty:string"],
+			"int": ["required:false", "type:list", "default:int"],
+			"str": ["required:false", "type:list", "default:str"],
+			"list": ["required:false", "type:str", "default:list"],
+			"obj": ["required:false", "type:str", "default:obj"],
+
+			"struct1": ["required:true", "type:struct_not_required"],
+			"struct2": ["required:false", "type:struct_required"],
+
+			"union": ["required:false", "type:struct_not_required|struct_required"],
+
+			"exists1": ["type: exists"],
+			"exists2": ["type: struct_not_required|exists"]
+		}
+}

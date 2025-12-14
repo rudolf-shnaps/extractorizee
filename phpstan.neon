@@ -1,0 +1,12 @@
+parameters:
+	level: 5
+	paths:
+		- src
+	universalObjectCratesClasses:
+		- Extractorizee\Rule\RuleItem
+		- Extractorizee\Rule\RuleListItem
+		- Extractorizee\Node\NodeTemplateItem
+		- Extractorizee\Node\NodeDataItem
+		- Extractorizee\Node\NodeMapItem
+		- Extractorizee\Node\NodeItem
+		- Extractorizee\Node\NodeMetaItem

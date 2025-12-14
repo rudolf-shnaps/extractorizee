@@ -1,0 +1,9 @@
+/.dump
+/.setup
+/.phpunit.cache
+/.vscode
+/dev
+/vendor
+
+/composer.lock
+!.gitignore

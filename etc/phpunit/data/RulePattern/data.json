@@ -1,0 +1,20 @@
+{
+	"scalar1": 123,
+	"scalar2": "asd",
+	"scalar_err": 123,
+	"scalar_union": 123,
+
+	"list_of_int": [1,2,3],
+	"list_key": [1,2,3],
+	"list_of_err": [1,2,3],
+	"list_of_union": ["id1", "id2", "id3"],
+
+	"obj_of_int": {"id1": 1, "id2": 2, "id3": 3},
+	"obj_key": {"id1": 1, "id2": 2, "id3": 3},
+	"obj_key_err": {"id1": 1, "id2": 2, "id3": 3},
+	"obj_of_err":{"id1": 1, "id2": 2, "id3": 3},
+	"obj_of_union": {"id1": 1, "id2": 2, "id3": 3},
+
+	"type_exclude": {"id1": 1, "id2": 2, "id3": 3},
+	"pattern_err": "qwe"
+}

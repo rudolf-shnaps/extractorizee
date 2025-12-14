@@ -1,0 +1,94 @@
+{
+	"structs":
+		{
+			"link1":
+				{
+					"data": ["type:any"],
+					"next": ["type:link1", "required:false"]
+				},
+			"link2":
+				{
+					"data": ["type:any"],
+					"next": ["type:null|link2"]
+				},
+			"link_error":
+				{
+					"data": ["type:any"],
+					"next": ["type:link_error"]
+				},
+			"company1":
+				{
+					"name": ["type:string"],
+					"include": ["type:list<company1>", "required:false"]
+				},
+			"company2":
+				{
+					"name": ["type:string"],
+					"include": ["type:null|list<company2>"]
+				},
+			"company_error":
+				{
+					"name": ["type:string"],
+					"include": ["type:list<company_error>"]
+				},
+			"book1":
+				{
+					"name": ["type:string"],
+					"pages": ["type:int"],
+					"author": ["type:string"]
+				},
+			"book2":
+				{
+					"name": ["type:string"],
+					"pages": ["type:int"],
+					"author": ["type:string", "required:false"]
+				},
+			"logicaly_correct":
+				{
+					"name": ["type:string", "required:false"],
+					"pages": ["type:int", "required:false"],
+					"author": ["type:string", "required:false"]
+				},
+			"magazine1":
+				{
+					"name": ["type:string"],
+					"pages": ["type:int"],
+					"publisher": ["type:string"]
+				},
+			"magazine2":
+				{
+					"name": ["type:string"],
+					"pages": ["type:int"],
+					"publisher": ["type:string", "required:false"]
+				},
+			"simple": ["type:list<num>", "non-empty:#<num>"],
+			"one": ["type:two"],
+			"two": ["type:one"],
+			"few_one": ["type:few_two"],
+			"few_two": ["type:few_three"],
+			"few_three": ["type:few_one"],
+			"fill_correct_node": ["type: str"],
+			"fill_correct_item": ["type: int"]
+		},
+	"template":
+		{
+			"book1": ["type:book1"],
+			"book_requered": ["type:book1", "required:false"],
+			"book_null": ["type:null|book1"],
+
+			"logicaly_correct": ["type:logicaly_correct"],
+
+			"book_or_magazine1": ["type:book1|magazine1"],
+			"book_or_magazine2": ["type:null|book1|magazine1"],
+			"something_struct": ["type:book2"],
+			"something_union": ["type:book2|magazine2"],
+
+			"chain1": ["type:link1"],
+			"chain2": ["type:link2"],
+			"holding1": ["type:list<company1>"],
+			"holding2": ["type:list<company2>"],
+			"holding3": ["type:list<company1|company2>"],
+
+			"test_simple": ["type:simple"]
+		}
+}

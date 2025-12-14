@@ -1,0 +1,80 @@
+{
+	"book1":
+		{
+			"name": "Awesome",
+			"pages": 100,
+			"author": "Ivan Ivanov"
+		},
+	"book_null": null,
+
+	"logicaly_correct": { },
+
+	"book_or_magazine1":
+		{
+			"name": "Paper Times",
+			"pages": 50,
+			"publisher": "Paper Times"
+		},
+	"book_or_magazine2": null,
+	"something_struct":
+		{
+			"name": "PDF",
+			"pages": 100
+		},
+	"something_union":
+		{
+			"name": "PDF",
+			"pages": 100
+		},
+
+	"chain1": {"data": 1, "next": {"data": 2, "next": {"data": 3}}},
+	"chain2": {"data": 1, "next": {"data": 2, "next": {"data": 3, "next": null}}},
+
+	"holding1":
+		[
+			{
+				"name": "The Biggest One",
+				"include":
+					[
+						{"name": "Big1"},
+						{"name": "Big2"},
+						{
+							"name": "Big3",
+							"include": [{"name": "Small1"}, {"name": "Small2"}, {"name": "Small3"}]
+						}
+					]
+			}
+		],
+	"holding2":
+		[
+			{
+				"name": "The Biggest One",
+				"include":
+					[
+						{"name": "Big1", "include": null},
+						{"name": "Big2", "include": null},
+						{
+							"name": "Big3",
+							"include": [{"name": "Small1", "include": null}, {"name": "Small2", "include": null}, {"name": "Small3", "include": null}]
+						}
+					]
+			}
+		],
+	"holding3":
+		[
+			{
+				"name": "The Biggest One",
+				"include":
+					[
+						{"name": "Big1", "include": null},
+						{"name": "Big2", "include": null},
+						{
+							"name": "Big3",
+							"include": [{"name": "Small1", "include": null}, {"name": "Small2", "include": null}, {"name": "Small3", "include": null}]
+						}
+					]
+			}
+		],
+	
+	"test_simple": [1, 2, "034", 5]
+}

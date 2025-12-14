@@ -1,0 +1,19 @@
+{
+    "template":
+    {
+        "check_node_correct": ["type: int", "check_node"],
+        "check_node_error": ["type: int", "check_node"],
+        "check_item": ["type: list<int>", "check_item"],
+        "simple_correct": ["type: str", "simple: hello"],
+        "simple_error": ["type: str", "simple: hello"],
+        "equal": ["type: int", "equal: important"],
+        "mask_equal": ["type:obj<str, str>", "equal: #<one, two>"]
+    },
+
+    "equal_values":
+    {
+        "one": "1",
+        "two": "2",
+        "three": "3"
+    }
+}

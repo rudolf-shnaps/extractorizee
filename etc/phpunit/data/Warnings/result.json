@@ -1,0 +1,14 @@
+{
+	"normal": {
+		"list": [1, 2, 3],
+		"object": {"id1": 1, "id2": 2, "id3": 3},
+		"list_required": [1, 2, 3],
+		"object_required": {"id1": 1, "id2": 2, "id3": 3},
+		"list_default": null,
+		"object_default": null
+	},
+	"warning": {
+		"list": ["", "", ""],
+		"object": {"id1": "", "id2": "", "id3": ""}
+	}
+}

@@ -1,0 +1,48 @@
+{
+    "template":
+    {
+        "empty": {
+            "some1": ["type: some|null", "non-empty: null"],
+            "some2": ["type: some|null", "non-empty: null"],
+            "some_list": ["type: list<some|null>", "non-empty: #<null>"]
+        },
+        "self_config_empty": {
+            "_": ["non-empty: arr"],
+			"id": ["type: int", "required: false"],
+			"text": ["type: str", "required: false"]
+        },
+        "self_config_required": {
+            "_": ["required: false"],
+			"id": ["type: int", "required: false"],
+			"text": ["type: str", "required: false"]
+        },
+        "recursive_correct": {
+            "chain1": ["type:link1"],
+            "chain2": ["type:link2"]
+        },
+        "recursive_error": {
+            "chain1": ["type:link_error"],
+            "chain2": ["type:link_error"]
+        }
+    },
+
+    "structs":
+    {
+        "link1": {
+            "data": ["type:any"],
+            "next": ["type:link1", "required:false"]
+        },
+        "link2": {
+            "data": ["type:any"],
+            "next": ["type:null|link2"]
+        },
+        "link_error": {
+            "data": ["type:any"],
+            "next": ["type:link_error"]
+        },
+        "some": {
+            "id": ["type: int"],
+            "text": ["type: str"]
+        }
+    }
+}

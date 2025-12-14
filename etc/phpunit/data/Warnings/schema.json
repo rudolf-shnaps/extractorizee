@@ -1,0 +1,22 @@
+{
+	"template":
+	{
+		"normal": {
+			"list": ["type: list"],
+			"object": ["type: object"],
+			"list_required": ["type: list", "required: false"],
+			"object_required": ["type: object", "required: false"],
+			"list_default": ["type: list", "required: false", "default: null"],
+			"object_default": ["type: object", "required: false", "default: null"]
+		},
+		"warning": {
+			"list": ["type: list", "non-empty: #<str>"],
+			"object": ["type: object", "non-empty: #<str>"]
+		}
+	},
+
+	"defaults":
+	{
+		"null": null
+	}
+}

@@ -1,0 +1,71 @@
+{
+	"normal": {
+		"str_length": "qwert",
+		"str_range_length": "qwert",
+		"str_range_length1": "qwert",
+		"str_range_length2": "qwert",
+
+		"list_length": ["qwert", "asdfg", "zxcvb"],
+		"list_range_length": ["qwert", "asdfg", "zxcvb"],
+		"list_range_length1": ["qwert", "asdfg", "zxcvb"],
+		"list_range_length2": ["qwert", "asdfg", "zxcvb"],
+		
+		"list_item_length": ["qwert", "asdfg", "zxcvb"],
+		"list_item_range_length": ["qwert", "asdfg", "zxcvb"],
+		"list_item_range_length1": ["qwert", "asdfg", "zxcvb"],
+		"list_item_range_length2": ["qwert", "asdfg", "zxcvb"],
+
+		"list_keys": ["qwert", "asdfg", "zxcvb"],
+
+		"list_both": ["qwert", "asdfg", "zxcvb"],
+		"list_both_range": ["qwert", "asdfg", "zxcvb"],
+		"list_both_range1": ["qwert", "asdfg", "zxcvb"],
+		"list_both_range2": ["qwert", "asdfg", "zxcvb"],
+
+		"obj_length": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_range_length": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_range_length1": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_range_length2": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		
+		"obj_item_length": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_item_range_length": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_item_range_length1": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_item_range_length2": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		
+		"obj_key_length": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_key_range_length": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_key_range_length1": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_key_range_length2": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		
+		"obj_key_item_length": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_key_item_range_length": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_key_item_range_length1": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_key_item_range_length2": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		
+		"obj_full_length": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_full_range_length": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_full_range_length1": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"},
+		"obj_full_range_length2": {"a1": "qwert", "a2": "asdfg", "a3": "zxcvb"}
+	},
+	"errors": {
+		"list_item_length": [],
+		"list_item_range_length": [],
+		"list_item_range_length1": [],
+		"list_item_range_length2": [],
+		
+		"obj_item_length": {},
+		"obj_item_range_length": {},
+		"obj_item_range_length1": {},
+		"obj_item_range_length2": {},
+		
+		"obj_key_length": {},
+		"obj_key_range_length": {},
+		"obj_key_range_length1": {},
+		"obj_key_range_length2": {},
+		
+		"obj_key_item_length": {},
+		"obj_key_item_range_length": {},
+		"obj_key_item_range_length1": {},
+		"obj_key_item_range_length2": {}
+	}
+}

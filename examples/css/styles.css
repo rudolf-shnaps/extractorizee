@@ -1,0 +1,98 @@
+*
+{
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+}
+
+body
+{
+padding-bottom: 100px;
+}
+
+.settings
+{
+padding: 10px;
+}
+
+.settings > div
+{
+padding: 5px 0px;
+}
+
+input.radio
+{
+position: relative;
+top: 3px;
+}
+
+.areas
+{
+display: -webkit-flex;
+display: -webkit-box;
+display: -moz-flex;
+display: -moz-box;
+display: -ms-flexbox;
+display: -ms-flex;
+display: -o-flex;
+display: flex;
+
+-webkit-flex-direction: row; 
+flex-direction: row;
+
+width: 100%;
+}
+
+.areas .column
+{
+padding: 0px 5px;
+width: 50%;
+}
+
+.area_title
+{
+margin :5px 0px;
+padding: 5px;
+width: 100%;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+.area
+{
+margin :5px 0px;
+padding: 0px;
+width: 100%;
+height: 500px;
+border: 1px solid #ddd;
+border-radius: 5px;
+}
+
+.sticky_button
+{
+position: fixed;
+padding-top: 30px;
+bottom: 0px;
+width: 100%;
+height: 80px;
+background: #ffffff;
+text-align: center;
+opacity: 0.9
+}
+
+.sticky_button .button
+{
+padding: 10px 30px;
+border: 1px solid rgb(71 95 223);
+border-radius: 100px;
+background: rgb(71 95 223);
+color: #fff;
+font-family: Arial, Helvetica, sans-serif;
+text-decoration: none;
+}
+
+.sticky_button .button:active
+{
+position: relative;
+top: 3px;
+left: 3px;
+}

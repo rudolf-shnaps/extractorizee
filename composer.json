@@ -1,0 +1,70 @@
+{
+	"name": "rudolf-shnaps/extractorizee",
+	"keywords": [
+		"json",
+		"array",
+		"schema",
+		"extract",
+		"validate",
+		"validator",
+		"validation",
+		"structure"
+	],
+	"description": "Extracting data from arrays and json using a schema",
+	"homepage": "https://github.com/rudolf-shnaps/extractorizee",
+	"type": "library",
+	"license": "MIT",
+	"authors": [
+		{
+			"name": "rudolf.shnaps",
+			"email": "rudolf.shnaps@mail.ru"
+		}
+	],
+	"version": "0.9.0",
+	"minimum-stability": "stable",
+	"autoload": {
+		"psr-4": {
+			"Extractorizee\\": "src/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"ExtractorizeeFixers\\": "etc/php-cs-fixer/fixers/",
+			"Tests\\": "etc/phpunit/tests",
+			"Tests\\Data\\": "etc/phpunit/data",
+			"Examples\\Rules\\": "examples/rules",
+			"Examples\\Api\\": "examples/api"
+		},
+		"files": [
+			"etc/phpunit/data/functions.php"
+		]
+	},
+	"require": {
+		"php": ">=8.0.0",
+		"ext-json": "*",
+		"ext-mbstring": "*"
+	},
+	"require-dev": {
+		"friendsofphp/php-cs-fixer": "^3.89",
+		"phpstan/phpstan": "^2.1",
+		"phpunit/phpunit": "^9",
+		"symfony/var-dumper": "^6.0",
+		"symfony/http-foundation": "^6.0"
+	},
+	"scripts": {
+		"dump": "bash -c './etc/scripts/dump.sh'",
+
+		"bs-add-check": "./vendor/bin/php-cs-fixer --config=./etc/php-cs-fixer/back_slashes_add_check.php fix ./src ./examples",
+		"bs-add": "./vendor/bin/php-cs-fixer --config=./etc/php-cs-fixer/back_slashes_add.php fix ./src ./examples",
+		"bs-remove-check": "./vendor/bin/php-cs-fixer --config=./etc/php-cs-fixer/back_slashes_remove_check.php fix ./src ./examples",
+		"bs-remove": "./vendor/bin/php-cs-fixer --config=./etc/php-cs-fixer/back_slashes_remove.php fix ./src ./examples",
+		"eq-check": "./vendor/bin/php-cs-fixer --config=./etc/php-cs-fixer/equals_check.php fix ./src ./examples",
+		"eq-replace": "./vendor/bin/php-cs-fixer --config=./etc/php-cs-fixer/equals_replace.php fix ./src ./examples",
+
+		"mystyle": "bash -c './etc/scripts/mystyle.sh'",
+		"psr12": "./vendor/bin/php-cs-fixer --config=./etc/php-cs-fixer/psr12.php fix ./src ./examples",
+		
+		"phpstan": "./vendor/bin/phpstan",
+		"test": "./vendor/bin/phpunit --colors"
+	}
+}

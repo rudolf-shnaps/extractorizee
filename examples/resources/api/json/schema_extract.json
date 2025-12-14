@@ -1,0 +1,27 @@
+{
+    "template":
+    {
+        "name": {
+            "first": ["type: str", "non-empty: str"],
+            "middle": ["type: str", "required: false"],
+            "last": ["type: str", "non-empty: str"]
+        },
+        "creditCards": ["type: obj<num, card|card_hidden>", "pattern: #<card_number, #>"]
+    },
+
+    "structs":
+    {
+        "card": {
+            "cvv": ["type: int"],
+            "issuer": ["type: str|null"]
+        },
+        "card_hidden": {
+            "hidden": ["type: bool"]
+        }
+    },
+
+    "patterns":
+    {
+        "card_number": "^[0-9]{16}$"
+    }
+}
